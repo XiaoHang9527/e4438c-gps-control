@@ -1,0 +1,11 @@
+/build/
+/dist/
+/scenarios/inputs/
+/scenarios/generated/
+__pycache__/
+*.py[cod]
+*.exe
+*.pdb
+*.pfx
+*.p12
+.env

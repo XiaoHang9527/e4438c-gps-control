@@ -1,0 +1,5 @@
+* text=auto
+*.cs text
+*.ps1 text
+*.py text eol=lf
+*.md text eol=lf
